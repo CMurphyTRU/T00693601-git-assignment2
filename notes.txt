@@ -1,3 +1,6 @@
 
 Today we learned git basics and repository structure
 My favorite subject is human computer interaction design
+Today we learned git basics and repository structure
+My favorite topic is AI
+
