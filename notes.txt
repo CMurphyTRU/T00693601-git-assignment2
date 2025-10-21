@@ -1,33 +1,3 @@
 
-exit
-
-
-dad
-asd
-asd
-dsad
-asdasdas
-das
-d
-asd
-asd
-asd
-as
-das
-da
-s
-
-/
-.
-done
-dasdas
-
-
-'EOF'
->>
-<<
-<
-end
-back
-done
 Today we learned git basics and repository structure
+My favorite subject is human computer interaction design
